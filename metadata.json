@@ -1,0 +1,10 @@
+{
+  "name": "SunuSérie",
+  "description": "Plateforme web et Android pour publier, découvrir et commenter les séries sénégalaises, avec recherche vocale et audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
